@@ -1,0 +1,23 @@
+[project]
+name = "ComfyUI_HunyuanFoley_fast"
+description = "Generate Audio from any video and or text"
+version = "2.1.2"
+license = {file = "LICENSE"}
+
+[project.urls]
+Repository = "https://github.com/juntaosun/ComfyUI_HunyuanFoley_fast"
+#  Fork by https://github.com/aistudynow/Comfyui-HunyuanFoley
+#  Used by Comfy Registry https://comfyregistry.org
+
+[tool.comfy]
+PublisherId = "juntaosun"
+DisplayName = "ComfyUI_HunyuanFoley_fast"
+Icon = ""
+
+
+
+
+
+
+
+
