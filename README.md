@@ -45,6 +45,8 @@ ComfyUI/models/hunyuanfoley/
 
 ## 致谢：Optimized based on the following repositories, thank you !  
 > Fork by https://github.com/aistudynow/Comfyui-HunyuanFoley  
+> Fork by https://github.com/juntaosun/ComfyUI_HunyuanFoley_fast
+
 Used by Comfy Registry https://comfyregistry.org
 
 
