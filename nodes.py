@@ -337,7 +337,7 @@ class HunyuanModelLoader:
                 "model_name": (model_files, {"default": "hunyuanvideo_foley.pth", "tooltip": "ComfyUI/models/hunyuanfoley/hunyuanvideo_foley.pth"}), 
                 "config_name": (config_files, {"default": "config.yaml", "tooltip": "ComfyUI/models/hunyuanfoley/config.yaml"}),  # 这里现在会显示扫描到的 yaml 文件
                 "precision": (["auto", "bf16", "fp16", "fp32"], {"default": "bf16", "tooltip": "Compute dtype for non-quantized params and autocast (auto = detect from checkpoint)"}), 
-                "quantization": (["fp8_e4m3fn", "fp8_e4m3fn", "fp8_e5m2", "auto"], {"default": "none", "tooltip": "FP8 weight-only storage for Linear layers, saves a few GB VRAM (compute still fp16/bf16)"})
+                "quantization": (["none", "fp8_e4m3fn", "fp8_e5m2", "auto"], {"default": "none", "tooltip": "FP8 weight-only storage for Linear layers, saves a few GB VRAM (compute still fp16/bf16)"})
             }
         }
 
