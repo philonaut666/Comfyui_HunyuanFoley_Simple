@@ -1,6 +1,6 @@
-# ComfyUI_HunyuanFoley_fast
+本项目来自于 ComfyUI_HunyuanFoley_fast， https://github.com/juntaosun/ComfyUI_HunyuanFoley_fast, 由于该项目删库了，且在新版本的comfyui上需要fix，故本项目就是一个修改版。
 
-Update: Now work on lowvram, also new workflow  
+Update: Now work for comfyui 0.47.0
 
 ComfyUI wrapper for **Tencent HunyuanVideo-Foley**.  
 
